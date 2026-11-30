@@ -59,7 +59,7 @@ The Carpentries provides translation infrastructure on the [Crowdin](https://cro
 
 ## Teaching
 
-- [The Carpentries Workshop](https://ukrainian-carpentries.github.io/2026-12-07-kyiv-imath-online/) (Unix shell and Programming with GAP) in the Institute of Mathematics of NAS of Ukraine (online, 7-11 December 2026)
+- [The Carpentries Workshop](https://ukrainian-carpentries.github.io/2026-12-07-kyiv-imath-online/) (Unix shell and Programming with GAP) in the Institute of Mathematics of NAS of Ukraine (online, 7 and 11 December 2026)
 
 - [The Carpentries Workshop](https://ukrainian-carpentries.github.io/2026-10-05-kyiv-imath-online/) (Unix shell, Git and Programming with GAP) in the Institute of Mathematics of NAS of Ukraine (online, 5-7 October 2026)
 
