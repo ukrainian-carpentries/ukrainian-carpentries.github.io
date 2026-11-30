@@ -59,6 +59,8 @@ The Carpentries надає інфраструктуру для переклад�
 
 ## Викладання
 
+- [Семінар The Carpentries](https://ukrainian-carpentries.github.io/2026-12-07-kyiv-imath-online/) (командний рядок Unix та програмування у GAP) в Інституті математики НАН України (онлайн, 7-11 грудня 2026 р.)
+
 - [Семінар The Carpentries](https://ukrainian-carpentries.github.io/2026-10-05-kyiv-imath-online/) (командний рядок Unix, контроль версій з Git та програмування у GAP) в Інституті математики НАН України (онлайн, 5-7 жовтня 2026 р.)
 
 - Вперше в Україні: офіційний [Семінар The Carpentries](https://ukrainian-carpentries.github.io/2026-01-20-dnipro-online/) (командний рядок Unix, контроль версій з Git та програмування у R) на [Зимовій школі із системного аналізу та штучного інтелекту](https://sau.nmu.org.ua/ua/school_analysis.intelligence/2026/winschool26.php) (Національний технічний університет "Дніпровська пoлiтехнікa", онлайн, 20-21 січня 2026 р.)
